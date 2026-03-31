@@ -1902,6 +1902,66 @@
 		)
 		(uuid f9d5779b-c35f-48c6-a97d-c93a783e7bbe)
 	)
+	(text "amps"
+		(exclude_from_sim no)
+		(at 247.65 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3d00829d-8d63-46a2-bc0f-a2c199ea8b33")
+	)
+	(text "MCU and Voltage measurement"
+		(exclude_from_sim no)
+		(at 100.33 150.876 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4cd13ef8-4184-4a70-abec-c672e60e84f7")
+	)
+	(text "Power Management"
+		(exclude_from_sim no)
+		(at 61.214 57.912 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "548bf81e-0b6c-45d7-a936-b6a68701d147")
+	)
+	(text "audio\nswitching"
+		(exclude_from_sim no)
+		(at 244.348 86.614 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "676791e1-8cbf-4a42-8fbe-1cc0bf6e2617")
+	)
+	(text "Common Grounding"
+		(exclude_from_sim no)
+		(at 144.78 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "920d6f01-82c7-441a-a3ab-9c7e3c3f3c88")
+	)
+	(text "Audio Sinks"
+		(exclude_from_sim no)
+		(at 237.744 28.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f5ad0c2b-157c-49b7-931f-c848d036ec2e")
+	)
 	(junction
 		(at 236.22 69.85)
 		(diameter 0)
